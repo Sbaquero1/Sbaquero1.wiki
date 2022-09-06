@@ -9,3 +9,8 @@
 
 * firmar compañero
 ##### [firmar compañero.pdf](https://github.com/Sbaquero1/Sbaquero1/files/9493308/firmar.companero.pdf)
+
+* Cronograma actividades
+##### 
+[Cronograma.pdf](https://github.com/Sbaquero1/Sbaquero1/files/9500659/Cronograma.pdf)
+
