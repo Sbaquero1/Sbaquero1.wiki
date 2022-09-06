@@ -4,7 +4,10 @@
 
  Se desea desarrollar una aplicación que permita realizar el ingreso de estudiantes, notas y porcentaje o valor de cada una de ellas durante un semestre universitario, donde permitirá realizar cálculos de promedio de cada nota enviado una alerta  al correo electrónico del estudiante cada vez que sea modificada una nota.
 
-
+***
+ Desarrollador: Stiven Fernando Baquero Herrera 
+ Cliente: Edwin Alexander Palacios Pinzon
+***
 
 
 
