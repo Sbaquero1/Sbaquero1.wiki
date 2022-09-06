@@ -1,1 +1,1 @@
-Stiven baquero
+Ingeniera de sistemas - U.Central.
