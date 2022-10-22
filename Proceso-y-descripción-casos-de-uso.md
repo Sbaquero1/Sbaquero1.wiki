@@ -173,84 +173,87 @@ Excepciones
 | Campo  | Información |
 | ------------- | ------------- |
 | Nombre| Stiven Fernando Baquero Herrera |
-| Descripción  | El usuario profesor ingresa dos datos indispensables usuario y contraseña donde seleccionara el botón iniciar sesión.  |
-| Datos de entrada  | Usuario, Contraseña |
-| Datos de Salida  | Inicio de sesión|
+| Descripción  | El usuario profesor es el único perfil que puede modificar un materia seleccionando el botón modificar materia damos guardar registro |
+| Datos de entrada  | Damos a modificar |
+| Datos de Salida  | Registro Modificado correctamente|
 | Actor  | Profesor   |
 
 Flujo
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)El sistema valida información ingresada |
-| |4)Otorga acceso al profesor |
+| 1)Click en el botón modificar  materia|  |
+| 2)Diligencia los datos solicitados a modificar,|
+| |3)El sistema carga los datos en la base de datos |
+| |4)Modificacion realizado |
 
 Excepciones
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)Contraseña o usuario incorrecto |
-| |4)Prueba de 3 veces cierra el aplicativo |
+| 1)Click en el botón modificar  materia|  |
+| 2)Diligencia los datos solicitados a modificar,|
+| |3)Datos faltantes o campos sin diligenciar |
+| |4)El sistema si no llena los datos no deja avanzar debe salir de la ventana |
+
 
 * Crear actividad
 ##### CU08:Crear actividad
 | Campo  | Información |
 | ------------- | ------------- |
 | Nombre| Stiven Fernando Baquero Herrera |
-| Descripción  | El usuario profesor ingresa dos datos indispensables usuario y contraseña donde seleccionara el botón iniciar sesión.  |
-| Datos de entrada  | Usuario, Contraseña |
-| Datos de Salida  | Inicio de sesión|
+| Descripción  | El usuario profesor es el único perfil que puede crear una actividad  seleccionando el botón crear actividad  asignamos nombre y sku damos guardar registro |
+| Datos de entrada  | Nombre,sku |
+| Datos de Salida  | Registro creado correctamente|
 | Actor  | Profesor   |
 
 Flujo
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)El sistema valida información ingresada |
-| |4)Otorga acceso al profesor |
+| 1)Click en el botón registrar actividad|  
+| 2)Diligencia los datos solicitados: nombres,sku,|
+| |3)El sistema carga los datos en la base de datos |
+| |4)Registro realizado |
 
 Excepciones
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)Contraseña o usuario incorrecto |
-| |4)Prueba de 3 veces cierra el aplicativo |
+| 1)Click en el botón modificar  materia|  |
+| 2)Diligencia los datos solicitados a modificar,|
+| |3)Datos faltantes o campos sin diligenciar |
+| |4)El sistema si no llena los datos no deja avanzar debe salir de la ventana |
+
 
 * Modificar actividad
 ##### CU09:Modificar actividad
 | Campo  | Información |
 | ------------- | ------------- |
 | Nombre| Stiven Fernando Baquero Herrera |
-| Descripción  | El usuario profesor ingresa dos datos indispensables usuario y contraseña donde seleccionara el botón iniciar sesión.  |
-| Datos de entrada  | Usuario, Contraseña |
-| Datos de Salida  | Inicio de sesión|
+| Descripción  | El usuario profesor es el único perfil que puede modificar una actividad seleccionando el botón modificar actividad damos guardar registro |
+| Datos de entrada  | Damos a modificar |
+| Datos de Salida  | Registro Modificado correctamente|
 | Actor  | Profesor   |
 
 Flujo
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)El sistema valida información ingresada |
-| |4)Otorga acceso al profesor |
+| 1)Click en el botón modificar  actividad|  |
+| 2)Diligencia los datos solicitados a modificar,|
+| |3)El sistema carga los datos en la base de datos |
+| |4)Modificacion realizado |
 
 Excepciones
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)Contraseña o usuario incorrecto |
-| |4)Prueba de 3 veces cierra el aplicativo |
+| 1)Click en el botón modificar  materia|  |
+| 2)Diligencia los datos solicitados a modificar,|
+| |3)Datos faltantes o campos sin diligenciar |
+| |4)El sistema si no llena los datos no deja avanzar debe salir de la ventana |
+
 
 * Registrar nota
 ##### CU010:Registrar nota
