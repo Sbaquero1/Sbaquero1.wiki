@@ -1,4 +1,14 @@
-| First Header  | Second Header |Second Header |
+| Codigo  | Nombre corto |Prioridad |
 | ------------- | ------------- |------------- |
-| Content Cell  | Content Cell  |Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
+| CU01  | Content Cell  |[x]Alta,[]Media,[]Baja |
