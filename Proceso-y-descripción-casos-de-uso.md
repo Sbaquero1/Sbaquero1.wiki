@@ -318,25 +318,24 @@ Excepciones
 | Campo  | Información |
 | ------------- | ------------- |
 | Nombre| Stiven Fernando Baquero Herrera |
-| Descripción  | El usuario profesor ingresa dos datos indispensables usuario y contraseña donde seleccionara el botón iniciar sesión.  |
-| Datos de entrada  | Usuario, Contraseña |
-| Datos de Salida  | Inicio de sesión|
+| Descripción  | El usuario profesor y estudiantes pueden consultar las notas y resultado de las notas seleccionando el botón consultar nota diligenciando el dato cedula |
+| Datos de entrada  | Cedula o sku del  estudiante si desea realizar un filtro|
+| Datos de Salida  | Notas del estudiante|
 | Actor  | Profesor   |
 
 Flujo
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)El sistema valida información ingresada |
-| |4)Otorga acceso al profesor |
-
+| 1)Click en el botón consular nota|  |
+| 2)Diligencia los datos solicitados a consultar,|
+| |3)El sistema carga los datos en la base de datos |
+| |4)Datos obtenidos  |
 Excepciones
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)Contraseña o usuario incorrecto |
-| |4)Prueba de 3 veces cierra el aplicativo |
+| 1)Click en el botón consular nota|  |
+| 2)Diligencia los datos solicitados a consultar,|
+| |3)Datos faltantes o campos sin diligenciar |
+| |4)El sistema no obtiene los datos |
