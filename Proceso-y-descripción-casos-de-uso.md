@@ -27,6 +27,8 @@ Excepciones
 | |3)Contraseña o usuario incorrecto |
 | |4)Prueba de 3 veces cierra el aplicativo |
 * Realizar registro usuario
+
+
 ##### CU02:Realizar registro usuario
 | Campo  | Información |
 | ------------- | ------------- |
