@@ -1,6 +1,23 @@
 * Realizar inicio de sesión
 ##### CU01:Realizar inicio de sesión
 
+| Campo  | Información |
+| ------------- | ------------- |
+| Nombre| Stiven Fernando Baquero Herrera |
+| Descripción  | El usuario profesor ingresa dos datos indispensables usuario y contraseña donde seleccionara el botón iniciar sesión.  |
+| Datos de entrada  | Usuario, Contraseña |
+| Datos de Salida  | Inicio de sesión|
+| Actor  | Profesor |
+
+| Flujo| 
+
+| Actor  | Sistema|
+| ------------- | ------------- |
+| 1)Ingresa los datos usuario y contraseña|  |
+| 2)Click en el botón iniciar sesión y contraseña|  |
+| |3)El sistema valida información ingresada |
+| |4) |
+
 * Realizar registro usuario
 ##### CU02:Realizar registro usuario
 * Crear estudiante
