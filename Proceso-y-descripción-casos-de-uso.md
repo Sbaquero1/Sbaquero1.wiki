@@ -89,84 +89,84 @@ Excepciones
 | Campo  | Información |
 | ------------- | ------------- |
 | Nombre| Stiven Fernando Baquero Herrera |
-| Descripción  | El usuario profesor ingresa dos datos indispensables usuario y contraseña donde seleccionara el botón iniciar sesión.  |
-| Datos de entrada  | Usuario, Contraseña |
-| Datos de Salida  | Inicio de sesión|
+| Descripción  | El usuario profesor es el único perfil que puede editar datos del estudiante como nombres apellidos sku o cedula, seleccionando el botón modificar perfil  |
+| Datos de entrada  | Datos a editar |
+| Datos de Salida  | Modificación exitosa|
 | Actor  | Profesor   |
 
 Flujo
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)El sistema valida información ingresada |
-| |4)Otorga acceso al profesor |
+| 1)Ingresa al aplicativos seleccionamos botón modificar perfil puede consultarlo por cedula o sku |  |
+| 2)Modifica los datos necesarios en el perfil escogido o seleccionado|  |
+| |3)El carga los campos editados en la base de datos del aplicativo |
+| |4)Modificación o ajuste exitoso |
 
 Excepciones
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)Contraseña o usuario incorrecto |
-| |4)Prueba de 3 veces cierra el aplicativo |
+| 1)Ingresa al aplicativos seleccionamos botón modificar perfil puede consultarlo por cedula o sku |  |
+| 2)Modifica los datos necesarios en el perfil escogido o seleccionado|  |
+| |3)Datos faltantes o campos sin diligenciar |
+| |4)El sistema si no llena los datos no deja avanzar debe salir de la ventana |
 
 * Crear semestre
 ##### CU05:Crear semestre
 | Campo  | Información |
 | ------------- | ------------- |
 | Nombre| Stiven Fernando Baquero Herrera |
-| Descripción  | El usuario profesor ingresa dos datos indispensables usuario y contraseña donde seleccionara el botón iniciar sesión.  |
-| Datos de entrada  | Usuario, Contraseña |
-| Datos de Salida  | Inicio de sesión|
+| Descripción  | El usuario profesor es el único perfil que puede crear un semestre seleccionando el botón crear semestre asignamos nombre,id y sku damos guardar registro |
+| Datos de entrada  | Nombre,id,sku |
+| Datos de Salida  | Registro creado correctamente|
 | Actor  | Profesor   |
 
 Flujo
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)El sistema valida información ingresada |
-| |4)Otorga acceso al profesor |
+| 1)Click en el botón registrar semestre|  |
+| 2)Diligencia los datos solicitados: Id,nombres,sku,|  |
+| |3)El sistema carga los datos en la base de datos |
+| |4)Registro realizado |
 
 Excepciones
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)Contraseña o usuario incorrecto |
-| |4)Prueba de 3 veces cierra el aplicativo |
+| 1)Click en el botón registrar semestre|  |
+| 2)Diligencia los datos solicitados: Id,nombres,sku,|  |
+| |3)Datos faltantes o campos sin diligenciar |
+| |4)El sistema si no llena los datos no deja avanzar debe salir de la ventana |
 
 * Crear Materia
 ##### CU06:Crear Materia
 | Campo  | Información |
 | ------------- | ------------- |
 | Nombre| Stiven Fernando Baquero Herrera |
-| Descripción  | El usuario profesor ingresa dos datos indispensables usuario y contraseña donde seleccionara el botón iniciar sesión.  |
-| Datos de entrada  | Usuario, Contraseña |
-| Datos de Salida  | Inicio de sesión|
+| Descripción  | El usuario profesor es el único perfil que puede crear un materia seleccionando el botón crear materia asignamos nombre,credito y sku damos guardar registro |
+| Datos de entrada  | Nombre,credito,sku |
+| Datos de Salida  | Registro creado correctamente|
 | Actor  | Profesor   |
 
 Flujo
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)El sistema valida información ingresada |
-| |4)Otorga acceso al profesor |
+| 1)Click en el botón registrar materia|  |
+| 2)Diligencia los datos solicitados: nombres,credito,sku,|
+| |3)El sistema carga los datos en la base de datos |
+| |4)Registro realizado |
 
 Excepciones
 
 | Actor  | Sistema|
 | ------------- | ------------- |
-| 1)Ingresa los datos usuario y contraseña|  |
-| 2)Click en el botón iniciar sesión y contraseña|  |
-| |3)Contraseña o usuario incorrecto |
-| |4)Prueba de 3 veces cierra el aplicativo |
+| 1)Click en el botón registrar semestre|  |
+| 2)Diligencia los datos solicitados:nombres,credito,sku,|
+| |3)Datos faltantes o campos sin diligenciar |
+| |4)El sistema si no llena los datos no deja avanzar debe salir de la ventana |
 
 * Modificar materia
 ##### CU07:Modificar materia
