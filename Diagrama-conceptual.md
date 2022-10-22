@@ -1,1 +1,1 @@
-![](https://github.com/Sbaquero1/Sbaquero1/blob/master/Modelo%20conceptual.png)
+![](https://github.com/Sbaquero1/Sbaquero1/blob/master/Untitled%20Diagram-Page-1.drawio%20(1).png)
