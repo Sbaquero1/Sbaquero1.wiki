@@ -33,6 +33,11 @@ Registro materias,Actualizar materias
 ![](https://github.com/Sbaquero1/Sbaquero1/blob/master/materias.png)
 
 
+Informacion de alumnos
+
+![](https://github.com/Sbaquero1/Sbaquero1/blob/master/informacion%20alumnos.png)
+
+
 
 
 
