@@ -38,6 +38,12 @@ Informacion de alumnos
 ![](https://github.com/Sbaquero1/Sbaquero1/blob/master/informacion%20alumnos.png)
 
 
+Gestión cursos:
+
+![](https://github.com/Sbaquero1/Sbaquero1/blob/master/Gestion%20curso.png)
+
+
+
 
 
 
