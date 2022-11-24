@@ -42,6 +42,10 @@ Gestión cursos:
 
 ![](https://github.com/Sbaquero1/Sbaquero1/blob/master/Gestion%20curso.png)
 
+Gestión de calificaciones e impresión 
+
+![](https://github.com/Sbaquero1/Sbaquero1/blob/master/gestion%20de%20calificaion.png)
+
 
 
 
