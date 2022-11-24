@@ -14,5 +14,10 @@ Se desea desarrollar una aplicación que permita realizar el ingreso de estudian
 
 Vista del software:
 
-Login;
+Login:
+
+
 ![](https://github.com/Sbaquero1/Sbaquero1/blob/master/login.png)
+
+
+
