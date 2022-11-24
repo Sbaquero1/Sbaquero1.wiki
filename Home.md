@@ -25,7 +25,10 @@ Registro de notas:
 ![](https://github.com/Sbaquero1/Sbaquero1/blob/master/Registro%20de%20notas.png)
 
 Registrar,Actualizar,Guardar Alumnos
-![](https://github.com/Sbaquero1/Sbaquero1/blob/master/Registro%20de%20notas.png)
+
+![](https://github.com/Sbaquero1/Sbaquero1/blob/master/alumnos.png)
+
+
 
 
 
