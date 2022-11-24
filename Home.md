@@ -20,4 +20,10 @@ Login:
 ![](https://github.com/Sbaquero1/Sbaquero1/blob/master/login.png)
 
 
+Registro de notas:
+
+https://github.com/Sbaquero1/Sbaquero1/blob/master/Registro%20de%20notas.png
+
+
+
 
