@@ -47,6 +47,12 @@ Gestión de calificaciones e impresión
 ![](https://github.com/Sbaquero1/Sbaquero1/blob/master/gestion%20de%20calificaion.png)
 
 
+Eliminación de tareas:
+
+![](https://github.com/Sbaquero1/Sbaquero1/blob/master/eliminar%20tareas.png)
+
+
+
 
 
 
