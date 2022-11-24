@@ -28,6 +28,10 @@ Registrar,Actualizar,Guardar Alumnos
 
 ![](https://github.com/Sbaquero1/Sbaquero1/blob/master/alumnos.png)
 
+Registro materias,Actualizar materias
+
+![](https://github.com/Sbaquero1/Sbaquero1/blob/master/materias.png)
+
 
 
 
